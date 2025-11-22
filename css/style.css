@@ -10,6 +10,11 @@
     background-color: #FDCF0B;
 }
 
+.bg-blackPrimaryBrand{
+    background-color: #000000;
+}
+
+
 .btn-yellowBrand{
     background-color: #FDCF0B;
     border: #FDCF0B;
@@ -170,8 +175,8 @@ p{
     }
 }
 
-.sponsorSection{
-    padding: 80px;
+.SponsorSection{
+    padding: 80px 0px;
     .list-item{
         width: 70%;
     }
@@ -211,7 +216,7 @@ p{
     }
 }
 
-.sponsorSection{
+.SponsorSection{
     .list-item{
         width: 100%;
     }

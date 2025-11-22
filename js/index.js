@@ -110,3 +110,47 @@ const gabungKendaraan = dataMobil.concat(dataMotor) //menggabungkan 2 array
 console.log(gabungKendaraan)
 
 
+function hitungTiket(){
+    //console.log('TEST FUNCTION')
+
+    const hargaTiketSatuan = 50000
+
+    var totalHargaTiket
+
+    const inputJumlahTiket = parseInt(document.getElementById('jumlahTiket').value)
+
+    totalHargaTiket = inputJumlahTiket * hargaTiketSatuan
+    //console.log(totalHargaTiket)
+
+    document.getElementById('hasilHitung').innerHTML = totalHargaTiket.toLocaleString('id-ID')
+
+}
+
+
+
+//JQUERY
+$(document).ready(function(){
+
+    $('#textEvent').hide()
+
+    //show
+    // $('#textEvent').click(function(){
+    //     // console.log('TEST JQUERY CLICK EVENT')
+    //     $('textEvent').show()
+    // })
+
+    //toggle
+    $('#showTextAffiliate').click(function(){
+
+        $('#textEvent').toggle('fast')
+
+        if($(this).text() == 'Show More'){
+            $(this).text('Show Less')
+        }else{
+            $(this).text('Show More')
+        }
+
+    })
+})
+
+
