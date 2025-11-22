@@ -182,14 +182,17 @@ p{
     }
 }
 
-.heroSection.Insights{
+.Insights{
     height: 500px;
     background: url(../assets/background2.jpg) no-repeat center center;
     background-size: cover;
     position: relative;
-    .heroLeft{
+    .caption{
+        .heroleft{
         height: 500px;
+       }
     }
+
 }
 
 
